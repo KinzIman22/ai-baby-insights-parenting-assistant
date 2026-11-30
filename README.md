@@ -61,7 +61,7 @@ ml-service/       Python ML service                (from Sprint 3)
 | Shabbar Ali Shah | Team member |
 
 **Advisor / Supervisor:** Zain Asghar
-**Group ID:** [to be added]
+**Group ID:** [F26SE045]
 
 ## Workflow
 
